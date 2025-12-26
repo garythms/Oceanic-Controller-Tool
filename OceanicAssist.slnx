@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Win32" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="OceanicAssist.vcxproj" Id="271900db-4a36-45e0-9dac-63f854ea486c" />
+</Solution>
